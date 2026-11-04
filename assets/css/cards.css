@@ -826,7 +826,7 @@
 @media print {
   @page teaching-card {
     size: letter landscape;
-    margin: 0.35in;
+    margin: 0.3in 0.35in;
   }
 
   html:has(body.teaching-cards-page),
@@ -842,7 +842,7 @@
 
   .teaching-cards-page .sketchbook-intro-cards .card {
     margin: 0;
-    padding: 0.2in 0;
+    padding: 0.2in 0 0;
     border-top: 2px solid var(--terra);
     break-inside: avoid;
     box-shadow: none;
@@ -859,114 +859,199 @@
     display: none;
   }
 
+  /* Title across the top, photo | text in the middle, meta across the
+     bottom. Rows: title, key question, activity, aims label, aims, meta.
+     The aims row absorbs spare height, so the photo (spanning rows 2-5)
+     always fills the middle of the sheet. */
   .teaching-cards-page .sketchbook-intro-cards .card .row {
     display: grid;
-    grid-template-columns: 1.25in 3.15in minmax(0, 1fr);
-    gap: 0.25in;
-    min-height: 7.35in;
+    grid-template-columns: 4.75in minmax(0, 1fr);
+    grid-template-rows: auto auto auto auto 1fr auto;
+    column-gap: 0.4in;
+    min-height: 7.55in;
   }
 
+  /* Meta strip: fields keep their natural width and the leftover space is
+     shared evenly between them. Free-text time and the tag list are capped
+     so long values wrap; only time gives up width when the strip is full. */
   .teaching-cards-page .card-meta-col {
-    width: auto;
-    min-width: 0;
-    margin: 0;
-    padding: var(--spacing-sm) 0;
-    flex-direction: column;
+    grid-column: 1 / -1;
+    grid-row: 6;
+    flex-direction: row;
     flex-wrap: nowrap;
     align-items: flex-start;
     justify-content: space-between;
-    min-height: 7.35in;
-    gap: var(--spacing-sm);
+    gap: 0.3in;
+    width: auto;
+    min-width: 0;
+    margin: var(--spacing-md) 0 0;
+    padding: var(--spacing-sm) 0 0;
     border: none;
+    border-top: 1px solid var(--mesa);
   }
 
+  .teaching-cards-page .card-meta-item {
+    flex: none;
+  }
+
+  .teaching-cards-page .card-meta-item:has(.card-meta-effort) {
+    flex: 0 1 auto;
+    max-width: 2.4in;
+  }
+
+  .teaching-cards-page .card-meta-item:has(.card-meta-tags) {
+    max-width: 3.4in;
+  }
+
+  /* Labels are headings on paper: match the value size so the uppercase
+     mono reads a step above the text it introduces */
   .teaching-cards-page .card-meta-label {
+    font-size: var(--text-md);
+    font-weight: 500;
     color: var(--dark-gray);
+    margin-bottom: 0.3rem;
   }
 
   .teaching-cards-page .card-meta-value {
-    font-size: var(--text-base);
+    font-size: var(--text-md);
     color: var(--black);
   }
 
+  /* Date matches the other values on paper instead of switching to mono */
+  .teaching-cards-page .card-meta-year {
+    font-family: var(--font-heading);
+    font-weight: 600;
+    letter-spacing: 0;
+  }
+
   .teaching-cards-page .card-meta-tags {
+    flex-direction: row;
+    flex-wrap: wrap;
     gap: var(--spacing-xs);
   }
 
+  /* Browsers drop backgrounds in print by default; keep the tag tint */
   .teaching-cards-page .card-meta-tags .sketch-tag {
-    padding: 0;
-    border: none;
-    color: var(--dark-gray);
+    padding: 0.2em 0.5em;
+    border: 1px solid var(--terra);
+    border-radius: var(--radius-md);
+    background: var(--teach-soft);
+    color: var(--terra-dark);
+    font-size: var(--text-xs);
+    white-space: nowrap;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
   }
 
-  .teaching-cards-page .sketchbook-intro-cards .card .col-sm-4,
-  .teaching-cards-page .sketchbook-intro-cards .card .col-sm-8,
-  .teaching-cards-page .sketchbook-intro-cards .card .col-sm-12 {
+  .teaching-cards-page .sketchbook-intro-cards .card .col-sm-4 {
+    grid-column: 1;
+    grid-row: 2 / 6;
+    position: relative;
     max-width: none;
     margin: 0;
     padding: 0;
   }
 
-  .teaching-cards-page .sketchbook-intro-cards .card .col-sm-12 {
-    grid-column: 2 / -1;
+  /* Dissolve the text column and card body so the title can leave the text
+     column. !important beats the .d-flex utility on the column. */
+  .teaching-cards-page .sketchbook-intro-cards .card .col-sm-8,
+  .teaching-cards-page .sketchbook-intro-cards .card .col-sm-12,
+  .teaching-cards-page .sketchbook-intro-cards .card-body {
+    display: contents !important;
   }
 
-  .teaching-cards-page .sketchbook-intro-cards .card .align-items-center {
-    align-items: flex-start !important;
+  .teaching-cards-page .sketchbook-intro-cards .card-body > * {
+    grid-column: 2;
   }
 
+  .teaching-cards-page .sketchbook-intro-cards .card-body > .card-title {
+    grid-column: 1 / -1;
+    grid-row: 1;
+  }
+
+  .teaching-cards-page .card-body > .sketch-section--key  { grid-row: 2; }
+  .teaching-cards-page .card-body > .sketch-section:not(.sketch-section--key) { grid-row: 3; }
+  .teaching-cards-page .card-body > .sketch-label         { grid-row: 4; }
+  .teaching-cards-page .card-body > .sketch-skills        { grid-row: 5; }
+
+  /* No photo (col-sm-12): text takes the full width */
+  .teaching-cards-page .sketchbook-intro-cards .card .col-sm-12 > .card-body > * {
+    grid-column: 1 / -1;
+  }
+
+  /* Matted print: white margin inside a thin rule, full color. Absolute so
+     the photo's natural height can't stretch the row it fills. */
   .teaching-cards-page .sketchbook-intro-cards .card-image {
+    position: absolute;
+    inset: 0;
     display: block;
+    box-sizing: border-box;
     width: 100%;
-    height: 7.35in;
+    height: 100%;
     min-height: 0;
     aspect-ratio: auto;
+    padding: 0.12in;
+    border: 1px solid var(--mesa);
+    background: var(--white);
     object-fit: cover;
     filter: none;
   }
 
-  .teaching-cards-page .sketchbook-intro-cards .card-body {
-    min-height: 0;
-    padding: var(--spacing-sm) 0 0;
-    justify-content: flex-start;
-  }
-
   .teaching-cards-page .sketchbook-intro-cards .card-title {
     font-family: Caveat, cursive;
-    font-size: clamp(2.7rem, 4.5vw, 3.2rem);
+    font-size: 4.5rem;
     font-weight: 400;
-    line-height: 1.12;
-    margin: 0 0 var(--spacing-xs);
+    line-height: 1;
+    margin: 0 0 var(--spacing-md);
     transform: none;
     text-shadow: none;
-    color: var(--black);
+    color: var(--terra);
   }
 
   .teaching-cards-page .sketch-label {
+    font-size: var(--text-xl);
+    font-weight: 500;
+    letter-spacing: 0.06em;
     color: var(--dark-gray);
-    margin-top: var(--spacing-md);
-    margin-bottom: var(--spacing-xs);
+    margin-top: var(--spacing-lg);
+    margin-bottom: 0.25rem;
+  }
+
+  /* The key question leads on its own, lined up with the top of the photo */
+  .teaching-cards-page .sketch-section--key .sketch-label {
+    display: none;
   }
 
   .teaching-cards-page .sketch-section {
-    font-size: var(--text-xl);
+    margin: 0;
+    font-size: var(--text-lg);
     line-height: 1.4;
     color: var(--black);
   }
 
   .teaching-cards-page .sketch-section--key {
+    padding-bottom: var(--spacing-md);
+    border-bottom: 1px solid var(--terra);
     font-size: var(--text-2xl);
     line-height: 1.25;
   }
 
+  /* Even space on both sides of the rule under the key question */
+  .teaching-cards-page .sketch-section--key + .sketch-section .sketch-label,
+  .teaching-cards-page .sketch-section--key + .sketch-label {
+    margin-top: var(--spacing-md);
+  }
+
+  /* Its row absorbs the spare height; keep the list at the top of it */
   .teaching-cards-page .sketch-skills {
     display: grid;
+    align-self: start;
     gap: var(--spacing-xs);
     margin: 0;
   }
 
   .teaching-cards-page .sketch-skills li {
-    font-size: var(--text-lg);
+    font-size: var(--text-base);
     line-height: 1.4;
     color: var(--black);
   }
