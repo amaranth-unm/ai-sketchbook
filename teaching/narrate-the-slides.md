@@ -87,3 +87,5 @@ Grade the close examination of the chosen slides. Strong work identifies a detai
 Check that the tool received the images. A link it cannot open may still produce plausible captions. Uploading images or a PDF export makes it easier to establish what was supplied.
 
 Keep the deck connected to the course so students have knowledge to bring to it. If many choose the same striking slides, use their comparisons to discuss what drew their attention and whether they interpreted the details in the same way.
+
+{% include typography/share-version.html question="Which image detail made your students interrupt the narration?" %}

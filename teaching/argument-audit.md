@@ -75,3 +75,5 @@ Model the sorting before students begin, especially if they haven't had to expla
 The model's confidence can make a thin objection seem more substantial than it is. Ask students what the objection would require them to change, and why that change would improve the argument. If they can't answer, the objection may need more examination.
 
 Very early drafts may produce only generic criticism. That can help a student recognize that the claim needs definition, but it gives them less to work with in this particular exercise.
+
+{% include typography/share-version.html question="Which objection was worth answering in your course?" %}

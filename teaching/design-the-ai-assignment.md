@@ -92,3 +92,5 @@ A tester's difficulty is useful information for the designer. It needn't mean th
 ## Before the peer test
 
 Check that topics were difficult for the designers themselves and that the exercises ask for more than an AI explanation followed by a summary. Make sure every tester has an assignment to try; a missing post otherwise costs someone else their class time.
+
+{% include typography/share-version.html question="Where did a classmate take the exercise in a direction its author hadn’t expected?" %}

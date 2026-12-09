@@ -16,7 +16,7 @@ body-class: teaching-cards-page
 
 # Sketches
 
-Classroom activities and assignments, with prompts, course context, and notes for trying them yourself. Check each sketch's status and handout to see how much has been tried and what students were asked to do.
+Pick a question you'd like to try in your course. Some sketches take a few minutes with a syllabus or a rubric. Others ask students to spend a class meeting, or a semester, on a problem. Each sketch tells you what to bring and how much its author has tried.
 {: .lede}
 
 </div>

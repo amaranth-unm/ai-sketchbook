@@ -9,24 +9,18 @@ scrollspy: true
 
 {% include typography/section-accent.html %}
 
-Share an experiment or a decision about AI in a class. Tell us what you tried, what happened, and what you'd change. An account of abandoning a tool or keeping AI out of an assignment belongs here too. A few paragraphs is enough to start.
+What would you tell a colleague over coffee about the last thing you tried with AI? It might be a line you changed in your syllabus, a question that got a quiet class talking, or an assignment you decided to keep free of AI.
 {: .lede}
 
-Your sketch is published under your name and licensed [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/), like everything else here: others can share and adapt it for noncommercial purposes, with credit to you, under the same license.
+## Send us a few lines
 
-For research workflows and experiments, contribute to [AI Workbench](https://amaranth.unm.edu/ai-workbench/contribute.html).
+[Email Amaranth](mailto:amaranth@unm.edu?subject=An%20idea%20for%20the%20AI%20Sketchbook) or drop by studio hours in Mesa Vista Hall 2068. Students, instructors, librarians, and staff are all welcome.
 
-## The easy way: just email us
+**Tried a sketch from the site?** Send its title, the course, and a few sentences about what you changed or noticed. A student who did the assignment is just as welcome to write in as the instructor who set it. We'll check the wording and credit with you, then link your note to the original sketch so the next reader can find both versions.
 
-[Send a draft to amaranth@unm.edu](mailto:amaranth@unm.edu). A few paragraphs is plenty. It helps if you touch on:
+**Have a sketch of your own?** Tell us what you hoped to find out and give us one detail someone else could use. An old and a revised syllabus line, a follow-up question, or the moment you called a halt to an activity are all good places to start. If it's still an idea, tell us what you'd like someone to try. We'll work on the draft with you.
 
-- the task and the course or project it belonged to
-- what you tried or decided against, and why
-- the prompts you used, if any
-- what happened, including an example of the work or a difficulty you encountered
-- what you'd change next time
-
-We'll shape it into a sketch, handle the technical parts, and check the draft with you before it goes live.
+We publish sketches under the contributor's name with a [CC BY-NC-SA 4.0 license](https://creativecommons.org/licenses/by-nc-sa/4.0/). Others can share or adapt them for noncommercial use with credit and the same license. If you're experimenting with AI in research, send your sketch to [AI Workbench](https://amaranth.unm.edu/ai-workbench/contribute.html).
 
 ## Writing a useful teaching sketch
 

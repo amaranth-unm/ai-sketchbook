@@ -88,3 +88,5 @@ A completed sequence can still produce a general response. Ask for a closer read
 Try asking about the books yourself, with the same access students will have. An answer based on an uploaded text may differ from one based only on a title. Be explicit about what students should give the tool.
 
 Old typography can also slow reading. A brief explanation of features such as the long s helps students get started. Ask for their initial notes at the beginning of the post so they remain part of the comparison.
+
+{% include typography/share-version.html question="Which source would you like your class to read twice?" %}

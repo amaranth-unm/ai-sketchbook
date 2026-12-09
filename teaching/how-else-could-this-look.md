@@ -96,3 +96,5 @@ The alternative articles also gave the discussion somewhere to go. Students had 
 - **Pairs accept the first response.** Ask to see their second and third prompts and why they changed the question.
 - **Generated rewrites introduce unsupported details.** Treat statistics, quotations, and historical claims as proposals needing verification.
 - **Every omission becomes a fault.** Bring the word limit back into the discussion. What should make room for the proposed addition, and why?
+
+{% include typography/share-version.html question="Which reading in your course would tell a different story if someone rearranged it?" %}

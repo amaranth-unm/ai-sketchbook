@@ -75,3 +75,5 @@ It also helps to compare responses across students. Even when they use the same 
 ## Before class
 
 Check which models and settings the playground currently offers, and run the comparison once yourself. The available models change, so the examples above may not be the ones your class sees. If two answers are similar, keep that result in the discussion rather than treating the contrast as guaranteed.
+
+{% include typography/share-version.html question="Which everyday question got your class comparing answers?" %}

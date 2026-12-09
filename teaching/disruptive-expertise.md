@@ -101,3 +101,5 @@ Ask where each historical quotation was found. An attributed quotation in an AI 
 If the comparison with AI could be attached to any technology, ask for a closer connection to the case. If the section on outcomes merely continues the chronology, return to a particular prediction and ask what happened to it.
 
 Budget a publishing demonstration and a help session. Drafts and peer review are easier to manage when everyone can find and read the pages before class.
+
+{% include typography/share-version.html question="Which older technology gave your students a fresh question about AI?" %}
