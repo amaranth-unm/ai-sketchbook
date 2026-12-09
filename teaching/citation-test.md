@@ -82,3 +82,5 @@ Compare the follow-up with the students' findings. Does it supply a usable link,
 Try the prompt before class so you know what kinds of references it produces. If the citations are accurate, students can examine the annotations and selection: why these sources, and what do they contribute? The exercise needn't depend on catching the tool fabricating a book.
 
 The most useful discussion starts with a particular citation and the work required to verify it. Ask what made it look trustworthy initially and what evidence eventually justified or changed that impression.
+
+{% include typography/share-version.html question="Which citation gave your students the most interesting chase?" %}

@@ -59,3 +59,5 @@ If you ran the activity, describe a particular response, difficulty, or change. 
 ## Assessment and adaptation
 
 For graded work, explain what you look for and what needs revision. Let a well-supported account of an unhelpful exchange satisfy the task; don't require students to find a benefit or an error. Include the practical advice a colleague would need: a confusing instruction, a source to check, whether a free account suffices, or an option to use a supplied response. End with an unresolved question if there is one; you don't need to summarize the lesson again.
+
+{% include typography/share-version.html question="What would you change for your course?" %}

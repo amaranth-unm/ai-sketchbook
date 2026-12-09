@@ -102,3 +102,5 @@ Give the same attention to agreement and disagreement with the model. Accepting 
 ## Preparing the reading
 
 Try the sequence yourself first. Answers can differ considerably depending on whether the tool has the article or is answering from its title. Make access to the text explicit in the instructions, and check the passages the model recommends. Knowing the reading's particular difficulties will help you respond when students encounter them. State which tool or account students can use and how they should supply the article. Another adaptation would be to provide one generated response for everyone to examine, avoiding the need for individual accounts.
+
+{% include typography/share-version.html question="Which passage did a student go back to after the conversation?" %}

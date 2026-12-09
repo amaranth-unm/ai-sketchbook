@@ -91,3 +91,5 @@ The essay quotes the relevant advice and the course passage, explains the compar
 Show examples of a request for elaboration and a question that draws on the course before students begin. Require named readings and keep quotations short enough to leave room for analysis.
 
 If students find different advice or different assumptions, have them document the variation. The assignment can accommodate those differences; it doesn't require one model answer that everyone learns to criticize.
+
+{% include typography/share-version.html question="What familiar piece of advice would sound different after a semester in your course?" %}

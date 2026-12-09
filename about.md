@@ -6,28 +6,24 @@ description: "Why we compare AI experiments at UNM, what the sketches contain, a
 
 # About
 
-The AI Sketchbook is a place for colleagues at UNM to compare experiences with AI in teaching. We collect assignments and classroom activities with enough detail that someone else can try them, question them, or suggest a change.
+Ever left a conversation with a colleague thinking, “I could try that on Thursday”? The AI Sketchbook gives those conversations a home. It's open to anyone at UNM who has a question about AI and teaching, including students with a different take on an assignment.
 {: .lede}
 
 {% include typography/section-accent.html %}
 
-## Why we're doing this
+## Why trade sketches?
 
-Students' use of AI gives us a reason to discuss it. Whether to ask them to use it is a separate decision. Reading a difficult passage and checking a generated summary ask different things of a student. Each assignment needs a reason for the work it gives to AI and the work it leaves to the student.
+Say you've asked AI to play three historians having an argument. How do you tell whether they disagree? A historian might listen for what each speaker accepts as evidence. An engineer trying the same exercise might ask which piece of evidence persuaded someone to change a design. Putting the two versions side by side gives both instructors a new question to take back to class.
 
-Writing a draft is often how students discover what they think. An assignment that supplies a generated draft gives up some of that practice. We want the sketches to explain what the comparison or revision makes possible, so colleagues can decide whether the trade is worth making in their courses. Keeping an assignment free of AI can be a considered teaching decision.
+We'd also like to hear from the people who tried the assignment from the other side of the desk. Where did you get stuck? When did you have a thought of your own that the AI answer sent you away from?
 
-Decisions about AI also involve training material, labor, resource use, and dependence on commercial providers. We welcome accounts of choosing not to use a tool for these reasons, as well as experiments that failed on their own terms.
+## What belongs here?
 
-Our companion site, [AI Workbench](https://amaranth.unm.edu/ai-workbench/), collects experiments with AI in research, from transcription and bibliographic work to mapping, models, and writing.
+A sketch can start before anyone sets foot in class. Maybe you asked AI a question about your late policy and its answer surprised you. Maybe you tried giving students a generated first draft and realized that writing the first few sentences was where you wanted them to spend their time. Tell us what you kept or changed and why. Decisions about cost, labor, training material, or dependence on a commercial tool belong here too.
 
-## What you'll find
+Some sketches include a handout from a course. Others are ideas looking for a first try. The labels **rough**, **lightly tested**, **tested**, and **refined** tell you how much experience the author has with that version. The account itself tells you what happened.
 
-**Sketches** describe classroom activities and assignments, including prompts, course context, and advice for adapting them. Some record a change made after an earlier version fell short.
-
-The status labels—**rough**, **lightly tested**, **tested**, and **refined**—describe how much an author has tried and revised a sketch. **Tested** means used in practice. It doesn't establish that students learned more or that another class will get the same result. Read the account for what the author actually observed.
-
-Faculty, students, librarians, and staff are welcome to contribute. A historian and a librarian may notice different problems in the same generated bibliography. Comparing those experiences is part of the point of keeping a local collection.
+For experiments with AI in research, visit [AI Workbench](https://amaranth.unm.edu/ai-workbench/).
 
 ## Related projects
 
@@ -47,4 +43,4 @@ Or bring an idea to Amaranth studio hours at Mesa Vista Hall 2068.
 
 ---
 
-*The AI Sketchbook is a project of [Amaranth Digital Humanities Studio](https://github.com/amaranth-unm) at the University of New Mexico, built with the [Xanthan](https://xanthan-web.github.io) open-source framework for academic Jekyll sites.*
+*The AI Sketchbook is a project of [Amaranth Digital Humanities Studio](https://amaranth.unm.edu/) at the University of New Mexico, built with the [Xanthan](https://xanthan-web.github.io) open-source framework for academic Jekyll sites.*

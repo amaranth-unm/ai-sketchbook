@@ -72,3 +72,5 @@ The exercise can raise questions about personalization and filter bubbles, but t
 Wineburg's comparison supplies a historical question that remains useful across these variations: is the response judging the commemoration, investigating the circumstances that produced it, or doing both? Students can answer that by pointing to the text in front of them.
 
 Rerun the prompt before class. Models change, and a contrast that appeared in one trial may not recur.
+
+{% include typography/share-version.html question="What did your class notice when you put the answers side by side?" %}

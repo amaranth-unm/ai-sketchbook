@@ -1,0 +1,6 @@
+{% comment %}
+  Invite a reader to send a note about this sketch. Use at the end of its body.
+  question: a question specific to the activity.
+  Usage: {% include typography/share-version.html question="Which line did you revise?" %}
+{% endcomment %}
+<p>{{ include.question | escape }} <a href="mailto:amaranth@unm.edu?subject={{ page.title | prepend: 'My version of ' | url_encode | replace: '+', '%20' }}">Send us a note about your version.</a></p>

@@ -99,3 +99,5 @@ Role definitions also give students something to revisit when the generated char
 - First drafts can be bland or turn into consecutive speeches. Revision should address how characters respond to each other.
 - Require readable dialogue formatting before the peer-reading step.
 - Check that students can use a text chatbot with the passage supplied. For an adaptation that doesn't require individual accounts, an instructor could generate a shared dialogue from students' role definitions and have the class examine it together.
+
+{% include typography/share-version.html question="Which line did your students rewrite to get the characters arguing?" %}

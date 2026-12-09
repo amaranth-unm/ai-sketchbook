@@ -97,3 +97,5 @@ For **Part 2**, look for evidence from the collection, precise citations, useful
 - Remind students to look for earlier names of buildings, people, and organizations.
 - Explain the distinction between the reference shelves and the unpublished collection they are there to consult.
 - Require the original AI response with the submission so the comparison has a stable reference.
+
+{% include typography/share-version.html question="What did a visit to your local archive change about the story?" %}

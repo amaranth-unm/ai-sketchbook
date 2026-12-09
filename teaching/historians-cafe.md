@@ -90,3 +90,9 @@ Approve the question before students spend time drafting. If their historians al
 AI characters often take turns speaking instead of answering each other. Ask students to locate an exchange in which one character has to respond to another's evidence or objection. That is a more useful revision target than a request to make the conversation livelier.
 
 Keep the dialogue formatted for reading. An unbroken block of text makes it difficult for classmates to follow who is arguing what.
+
+## Try it in another field
+
+What if the people at the table agreed on the figures but disagreed about what to buy? [The Design Review]({{ '/teaching/design-review.html' | relative_url }}) is a proposed engineering version of this assignment. We'd love to hear from someone who tries it with a design problem of their own.
+
+{% include typography/share-version.html question="What would count as a real disagreement in your discipline?" %}
