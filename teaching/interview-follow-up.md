@@ -2,6 +2,8 @@
 layout: sketchbook
 title: "What Happened on That Shift?"
 summary: "Rehearse an oral-history interview with a fictional dining worker. Trade follow-up questions and see where they lead."
+thumbnail: "images/kitchen-night-shift-1941.jpg"
+thumbnail-credit: 'Russell Lee, boarding-house kitchen workers making sandwiches for night-shift aircraft workers, San Diego, June 1941. [Library of Congress](https://www.loc.gov/item/2017789592/). Public domain.'
 date: 2026-12-09
 status: rough
 type: role-play

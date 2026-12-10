@@ -164,9 +164,15 @@ footer h5,
 }
 
 .site-footer-sketchbook .footer-bottom-brand,
-.site-footer-sketchbook .footer-bottom-contact {
+.site-footer-sketchbook .footer-bottom-contact,
+.site-footer-sketchbook .footer-license {
   color: var(--muted-gray);
   font-size: var(--text-xs);
+}
+
+.site-footer-sketchbook .footer-license {
+  margin: 0.4rem 0 0;
+  text-align: center;
 }
 
 .site-footer-sketchbook .footer-brand {
@@ -304,8 +310,8 @@ p:has(> .section-accent) {
 
 
 /* ─── Print ───────────────────────────────────────────────────────────────────
-   Sketch pages print as clean handouts: content, summary box, and the
-   "Using This Sketch" citation; no navigation, search, or related cards. */
+   Sketch pages print as clean handouts: content and summary box;
+   no navigation, search, or related cards. */
 @media print {
   .navbar,
   .search-overlay,
@@ -334,20 +340,13 @@ p:has(> .section-accent) {
   }
 
   .sketch-info,
-  .callout,
-  .sketch-license {
+  .callout {
     break-inside: avoid;
   }
 
   h2,
   h3 {
     break-after: avoid;
-  }
-
-  .sketch-license {
-    background: none;
-    border-top: 1px solid #999;
-    padding: 0.5rem 0 0;
   }
 
   /* The teaching index prints as cards, without an introductory cover sheet.

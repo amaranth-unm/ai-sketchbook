@@ -16,3 +16,5 @@ Research experiments have moved to the companion [AI Workbench](https://amaranth
 Printing the teaching index from the browser gives one landscape letter poster per card. Research URLs are compatibility redirects; their old image and PDF files remain available for existing external links. Policy sketches are unpublished (excluded in `_config.yml`) but kept in `policy/`.
 
 AI Sketchbook is a project of [Amaranth Digital Humanities Studio](https://amaranth.unm.edu/) at UNM. [Email a draft](mailto:amaranth@unm.edu) or use the site's contribution guide.
+
+Original sketch text is shared under [CC0](https://creativecommons.org/publicdomain/zero/1.0/) for unrestricted reuse and adaptation, without required attribution. Images retain their own licenses, identified in their credits. The site template and code retain the GPL-3.0 license in `LICENSE`.

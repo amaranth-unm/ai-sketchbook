@@ -2,6 +2,8 @@
 layout: sketchbook
 title: "Where Does Albuquerque History Begin?"
 summary: "Write two openings for a short history of Albuquerque. Follow what each starting point asks the reader to care about."
+thumbnail: "images/albuquerque-sanborn-map-1891.jpg"
+thumbnail-credit: 'Sanborn Map Company, *Albuquerque, Bernalillo County, New Mexico*, sheet 1, January 1891. [Library of Congress, Geography and Map Division, Sanborn Maps Collection](https://www.loc.gov/item/sanborn05670_001/). Public domain.'
 date: 2026-12-09
 status: rough
 type: activity

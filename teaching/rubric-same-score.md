@@ -2,6 +2,8 @@
 layout: sketchbook
 title: "What If Both Papers Get the Same Score?"
 summary: "Score two short responses with your rubric, then ask AI to score them. See which words let you reward the work you care about."
+thumbnail: "images/claremont-hotel-menu-1900.jpg"
+thumbnail-credit: 'Claremont Hotel menu, 1900. [New York Public Library, Buttolph Collection of Menus](https://digitalcollections.nypl.org/items/510d47db-4861-a3d9-e040-e00a18064a99). Public domain.'
 date: 2026-12-09
 status: rough
 type: course planning

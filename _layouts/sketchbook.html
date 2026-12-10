@@ -41,7 +41,6 @@
     {% if page.wide %}
       <div class="{{ container_class }}">
         {{ content }}
-        {% include layout/sketch-license.html %}
         {% include nav/related-sketches.html %}
         {% include nav/sketch-pagination.html %}
       </div>
@@ -50,7 +49,6 @@
         <div class="scrollspy-wrapper">
           <div class="scrollspy-content">
             {{ content }}
-            {% include layout/sketch-license.html %}
             {% include nav/related-sketches.html %}
             {% include nav/sketch-pagination.html %}
           </div>
@@ -60,7 +58,6 @@
     {% else %}
       <div class="{{ container_class }} sketchbook-container--narrow">
         {{ content }}
-        {% include layout/sketch-license.html %}
         {% include nav/related-sketches.html %}
         {% include nav/sketch-pagination.html %}
       </div>
