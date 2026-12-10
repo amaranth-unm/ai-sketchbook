@@ -11,7 +11,7 @@ effort: "30 min in class"                                   # optional — shown
 tools:                                                       # optional — AI tools used, if any
   - name the tool used, or the capabilities a proposed activity requires
 level: any                                                   # optional — who this is for, e.g. "any", "intro", "advanced"
-author: "Your Name, Department"                              # recommended — shown in the summary box; the citation uses the name before the comma
+author: "Your Name, Department"                              # recommended — shown in the summary box
 context: "HIST 1105 Making History (intro survey), UNM"       # recommended — the course where you ran it: number, title, level
 last-run: "Spring 2026"                                       # recommended — most recent term you ran it; add the AI tools if it matters, e.g. "Spring 2026 (ChatGPT, Claude)"
 handout: "https://example.edu/your-assignment-page"           # optional — link to the student-facing assignment as students saw it

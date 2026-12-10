@@ -20,7 +20,7 @@ What would you tell a colleague over coffee about the last thing you tried with 
 
 **Have a sketch of your own?** Tell us what you hoped to find out and give us one detail someone else could use. An old and a revised syllabus line, a follow-up question, or the moment you called a halt to an activity are all good places to start. If it's still an idea, tell us what you'd like someone to try. We'll work on the draft with you.
 
-We publish sketches under the contributor's name with a [CC BY-NC-SA 4.0 license](https://creativecommons.org/licenses/by-nc-sa/4.0/). Others can share or adapt them for noncommercial use with credit and the same license. If you're experimenting with AI in research, send your sketch to [AI Workbench](https://amaranth.unm.edu/ai-workbench/contribute.html).
+We publish sketches under the contributor's name and share the text under [CC0](https://creativecommons.org/publicdomain/zero/1.0/), so anyone can reuse or adapt it without asking permission or providing attribution. If you're experimenting with AI in research, send your sketch to [AI Workbench](https://amaranth.unm.edu/ai-workbench/contribute.html).
 
 ## Writing a useful teaching sketch
 
@@ -116,7 +116,7 @@ Go back to your fork at `github.com/YOUR-USERNAME/ai-sketchbook`.
 - Click **Create pull request**
 - Add a short note and click **Create pull request** again
 
-That sends your sketch to us for review. We'll either merge it into the live site or send you feedback. By submitting, you agree to publish it under the site's [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) license.
+That sends your sketch to us for review. We'll either merge it into the live site or send you feedback. By submitting, you agree to share your original sketch text under [CC0](https://creativecommons.org/publicdomain/zero/1.0/).
 
 ## Questions?
 

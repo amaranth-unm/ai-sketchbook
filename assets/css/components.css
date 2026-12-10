@@ -411,16 +411,7 @@ figure.left img {
 }
 
 
-/* ─── Using This Sketch (license + citation) ──────────────────────────────── */
-.sketch-license {
-  margin: var(--spacing-xl) 0 var(--spacing-lg);
-  padding: var(--spacing-sm) 1.25rem;
-  background: var(--off-white);
-  border-top: 1px solid var(--rule-gray);
-  font-size: var(--text-sm);
-  color: var(--mid-gray);
-}
-
+/* ─── Related sketches ────────────────────────────────────────────────────── */
 .sketch-aside-heading {
   font-family: var(--font-mono);
   font-size: var(--text-xs);
@@ -431,31 +422,6 @@ figure.left img {
   margin: 0 0 0.6rem;
 }
 
-.sketch-license p {
-  margin: 0 0 0.6rem;
-}
-
-.sketch-license-label {
-  font-family: var(--font-mono);
-  font-size: var(--text-label);
-  text-transform: uppercase;
-  letter-spacing: 0.1em;
-  color: var(--muted-gray);
-  margin-bottom: 0.2rem !important;
-}
-
-.sketch-license-image .sketch-license-label {
-  display: inline;
-  margin-right: 0.35rem;
-}
-
-.sketch-citation {
-  color: var(--dark-gray);
-  overflow-wrap: anywhere;
-}
-
-
-/* ─── Related sketches ────────────────────────────────────────────────────── */
 .sketch-related {
   margin: 0 0 var(--spacing-lg);
 }

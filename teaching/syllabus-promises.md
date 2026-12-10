@@ -2,6 +2,8 @@
 layout: sketchbook
 title: "What Did My Syllabus Just Promise?"
 summary: "Try answering a student's question using only your syllabus. Ask AI to do the same, then compare the sentences you each relied on."
+thumbnail: "images/sachs-teaching-syllabus-1909.jpg"
+thumbnail-credit: 'Julius Sachs, title page of *Syllabus of a General Course on the Theory and Practice of Teaching in the Secondary School*, 1909. [Library of Congress, via Internet Archive](https://archive.org/details/syllabusofgenera00sach). Public domain.'
 date: 2026-12-09
 status: rough
 type: course planning

@@ -2,6 +2,8 @@
 layout: sketchbook
 title: "The Design Review"
 summary: "Stage a disagreement about a purchase for a campus bike shop. Students check what each reviewer counted and what might change the decision."
+thumbnail: "images/wright-bicycle-shop-1897.jpg"
+thumbnail-credit: 'Orville Wright and Edwin H. Sines filing bicycle frames in the Wright bicycle shop, Dayton, Ohio, 1897. [Library of Congress](https://www.loc.gov/item/2001696436/). Public domain.'
 date: 2026-12-09
 status: rough
 type: activity
